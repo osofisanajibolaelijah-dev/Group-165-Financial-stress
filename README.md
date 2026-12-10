@@ -8,7 +8,7 @@ Financial stress occurs when low account balances, irregular income, or rising e
 - **Training Set:** 40,000 records across 184 columns (customer profile features + 6 months of transaction metrics from `M6` oldest to `M1` newest + target variable).
 - **Test Set:** 30,000 records across 183 columns.
 - **Data Integrity:** Zero missing values, zero exact duplicate rows, and zero negative numeric values. Approximately 46.5% of numeric entries are `0`, reflecting months with no activity in specific transaction categories.
-- **Class Distribution:** Imbalanced binary target — **15%** positive stress cases (`1`) and **85%** non-stress cases (`0`).
+- **Class Distribution:** Imbalanced binary target: **15%** positive stress cases (`1`) and **85%** non-stress cases (`0`).
 - **Grouping Proxy (`cust`):** Combining 8 profile attributes (`arpu`, `age`, `gender`, `region`, `smartphone`, `segment`, `earning_pattern`, and `x_90_d_activity_rate`) yielded **10,000 unique profile keys**, each appearing 4 times in the training set and 3 times in the test set.
 
 
